@@ -112,3 +112,7 @@ Para convertir las imágenes aprobadas en carruseles y programarlos, usa nuestro
 ## Quién lo mantiene
 
 [LeverCrew](https://www.levercrew.com/es/), una agencia de marketing con IA para equipos de ventas y marketing, en Barcelona y Madrid. Creamos [contenido con IA para tiendas online](https://www.levercrew.com/es/contenido-ia/). Uno de nuestros fundadores dirige DesignerBox. Contacto: info@levercrew.com
+
+## Licencia
+
+Puedes usarlo, cambiarlo y compartirlo gratis, también en el trabajo: [licencia MIT](LICENSE). Los nombres de productos y las marcas son de sus propietarios.

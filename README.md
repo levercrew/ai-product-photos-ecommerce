@@ -133,3 +133,7 @@ We read the tool names and options from the DesignerBox MCP server on 30 Decembe
 ## About
 
 This repo is kept by [LeverCrew](https://www.levercrew.com/), an AI marketing agency for sales and marketing teams, based in Barcelona and Madrid. We make [AI content for online stores](https://www.levercrew.com/ai-content/). One of our founders runs DesignerBox. Contact: info@levercrew.com
+
+## Licence
+
+Free to use, change and share, also at work: [MIT licence](LICENSE). Product names and trademarks belong to their owners.
