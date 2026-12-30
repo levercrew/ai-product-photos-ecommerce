@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "AI product photos for ecommerce: make store content with Claude and the DesignerBox MCP"
+type: software
+authors:
+  - name: "LeverCrew"
+    website: "https://www.levercrew.com/"
+date-released: "2026-12-30"
+url: "https://www.levercrew.com/blog/ai-product-photography-for-ecommerce/"
+repository-code: "https://github.com/levercrew/ai-product-photos-ecommerce"
+keywords:
+  - AI product photography
+  - ecommerce
+  - MCP server
+  - ad creatives
